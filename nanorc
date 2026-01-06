@@ -1,0 +1,15 @@
+Mac Setup:
+
+include "/opt/homebrew/Cellar/nano/*/share/nano/*.nanorc"
+set linenumbers
+set tabsize 4
+bind ^S savefile main
+
+TODO
+Fedora Setup:
+
+set linenumbers
+set tabsize 4
+bind ^S savefile main
+pull updated rc files for better syntax highlighting
+https://github.com/scopatz/nanorc/blob/master/python.nanorc
